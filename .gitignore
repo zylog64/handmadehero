@@ -1,0 +1,19 @@
+# Visual Studio build output
+x64/
+x86/
+Debug/
+Release/
+
+# VS cache/settings
+.vs/
+
+# Intermediate files
+*.obj
+*.pdb
+*.ilk
+*.idb
+
+# Executables/libraries
+*.exe
+*.dll
+*.lib
